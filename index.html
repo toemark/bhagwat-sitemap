@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>भगवत प्राप्ति संदेश दर्शन - Sitemap</title>
+    <meta
+      name="description"
+      content="Bhagwat Prapti Sandesh Darshan sitemap links, auto-updated from the original sitemap page."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-grid">
+        <div class="brand-block">
+          <div class="mark" aria-hidden="true">ॐ</div>
+          <div>
+            <p class="eyebrow">Auto-updated sitemap</p>
+            <h1>भगवत प्राप्ति संदेश दर्शन</h1>
+            <p class="subtitle">
+              Original sitemap se synced saare public links ek saaf, searchable page par.
+            </p>
+          </div>
+        </div>
+        <div class="source-panel" aria-label="Sitemap source details">
+          <span>Source</span>
+          <a id="sourceLink" href="https://bhagwatpraptisandeshdarshan.com/sitemap/">
+            bhagwatpraptisandeshdarshan.com/sitemap
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap main-area">
+      <section class="summary-strip" aria-label="Sitemap summary">
+        <div>
+          <span class="metric" id="totalLinks">0</span>
+          <span class="metric-label">Links</span>
+        </div>
+        <div>
+          <span class="metric" id="visibleLinks">0</span>
+          <span class="metric-label">Visible</span>
+        </div>
+        <div class="updated-block">
+          <span class="metric-label">Last update</span>
+          <span id="lastUpdated">Loading...</span>
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="Search and sort controls">
+        <label class="search-box">
+          <span>Search links</span>
+          <input id="searchInput" type="search" placeholder="शीर्षक, URL ya path search karein" autocomplete="off">
+        </label>
+        <label class="select-box">
+          <span>Sort</span>
+          <select id="sortSelect">
+            <option value="original">Sitemap order</option>
+            <option value="title">Title A-Z</option>
+            <option value="url">URL A-Z</option>
+          </select>
+        </label>
+        <button class="ghost-button" id="copyButton" type="button">Copy visible links</button>
+      </section>
+
+      <p class="status-line" id="statusLine" role="status">Sitemap data load ho raha hai...</p>
+
+      <section class="link-grid" id="linkGrid" aria-label="Sitemap links"></section>
+
+      <section class="empty-state" id="emptyState" hidden>
+        <h2>Abhi links available nahi hain</h2>
+        <p>
+          GitHub Action pehli baar run hote hi sitemap se links fetch karke yahan dikha dega.
+        </p>
+        <a href="https://bhagwatpraptisandeshdarshan.com/sitemap/">
+          Original sitemap open karein
+        </a>
+      </section>
+
+      <section class="static-link-note" aria-label="Static dofollow backlinks page">
+        <h2>Static dofollow backlinks</h2>
+        <p>
+          Crawlers ke liye plain HTML backlinks page bhi available hai. Is page par sabhi links normal
+          anchors hain, bina `nofollow`, `sponsored`, ya `ugc` relation ke.
+        </p>
+        <a href="links.html">Static links page open karein</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Data auto-refresh: GitHub Actions</span>
+        <span>Source: bhagwatpraptisandeshdarshan.com</span>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

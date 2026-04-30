@@ -1,0 +1,9 @@
+{
+  "name": "bhagwat-sitemap-page",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "update:sitemap": "node scripts/update-sitemap.mjs"
+  }
+}
